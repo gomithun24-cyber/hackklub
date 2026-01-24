@@ -1,0 +1,16 @@
+img{
+    width: 400px;
+}
+body{
+    text-align:center;
+    font-family: 'Arial';
+    background: rgb(132, 209, 247);
+    
+}
+
+p {
+    color: rgb(247, 128, 249);
+}
+h1{
+    color: rgb(247, 128, 249);
+}
